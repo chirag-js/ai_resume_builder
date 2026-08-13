@@ -1,0 +1,48 @@
+skill,category
+python,programming
+java,programming
+c++,programming
+c#,programming
+.net,programming
+javascript,programming
+sql,databases
+mysql,databases
+postgresql,databases
+mongodb,databases
+sqlite,databases
+pandas,data
+numpy,data
+power bi,data
+excel,data
+data visualization,data
+statistics,data
+machine learning,ml
+scikit-learn,ml
+deep learning,ml
+pytorch,ml
+tensorflow,ml
+nlp,ml
+transformers,ml
+hugging face,ml
+llm,ml
+rag,ml
+opencv,ml
+cnn,ml
+yolo,ml
+langchain,ml
+flask,web
+fastapi,web
+django,web
+rest api,web
+react,web
+node.js,web
+docker,cloud
+kubernetes,cloud
+aws,cloud
+azure,cloud
+gcp,cloud
+cloud deployment,cloud
+git,tools
+github,tools
+streamlit,tools
+mlflow,tools

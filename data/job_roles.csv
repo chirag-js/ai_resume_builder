@@ -1,0 +1,8 @@
+job_role,required_skills
+Data Analyst,python;sql;excel;pandas;power bi;data visualization;statistics
+Machine Learning Engineer,python;machine learning;scikit-learn;fastapi;docker;numpy;pandas
+AI Engineer,python;deep learning;llm;rag;apis;pytorch;langchain
+NLP Engineer,python;nlp;transformers;hugging face;spacy;pytorch
+Computer Vision Engineer,python;opencv;cnn;yolo;pytorch;image processing
+Python Developer,python;flask;fastapi;rest api;sql;git;github
+Junior Python Developer,python;flask;fastapi;rest api;sql;git;github;cloud deployment

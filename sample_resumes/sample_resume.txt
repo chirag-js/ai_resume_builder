@@ -1,0 +1,13 @@
+John Doe
+Aspiring Data Analyst
+
+Skills:
+Python, SQL, Pandas, Excel, Power BI, Data Visualization, Statistics, Git
+
+Projects:
+- Built a sales dashboard using Power BI and SQL to track quarterly revenue.
+- Analyzed customer churn data using Pandas and Python, presenting findings with charts.
+- Automated a weekly reporting pipeline using Python scripts and Git version control.
+
+Education:
+B.Tech in Computer Science, 2026 (expected)
